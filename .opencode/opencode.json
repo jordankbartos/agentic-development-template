@@ -1,0 +1,21 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "command": {
+    "draft-spec": {
+      "description": "Draft a specification",
+      "template": "Use spec-draft skill to write specification."
+    },
+    "review-spec": {
+      "description": "Review spec against standards",
+      "template": "Delegate to spec-review agent."
+    },
+    "review-docs": {
+      "description": "Review documentation against spec and code",
+      "template": "Delegate to docs-review agent to verify documentation is synchronized with the new changes."
+    },
+    "review-code": {
+      "description": "Review code against spec",
+      "template": "Delegate to code-review agent to review codebase."
+    }
+  }
+}
